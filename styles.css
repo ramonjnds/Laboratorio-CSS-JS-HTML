@@ -1,0 +1,22 @@
+/* Todos los elementos <h1> serán verdes */
+h1 {
+  color: green;
+}
+
+/* Clase "blue" con texto azul */
+.blue {
+  color: blue;
+}
+
+/* ID "red" con texto rojo */
+#red {
+  color: red;
+  
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+}
